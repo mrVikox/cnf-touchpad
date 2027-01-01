@@ -4,7 +4,11 @@ Makes a click on the DualSense touchpad count as **Create** (the Xbox View butto
 
 It is a small `SDL3.dll` that answers one function, `SDL_GetGamepadButton`, and forwards everything else to the original SDL, kept beside it as `SDL3_real.dll`. It changes no memory of the game, writes no files and uses no network. cnf's own rumble, haptics and trigger settings stay as they are.
 
-Made for the cnf build that ships SDL 3.4.22. Tested outside the game with a virtual gamepad and a DualSense over USB. Finger gestures on the touchpad are not supported, only the click.
+Made for the cnf build that ships SDL 3.4.22. Tested in the game with a DualSense over USB, on one PC; Bluetooth is untested.
+
+There is nothing to set up: it works as soon as it is installed, and cnf's F11 menu has no option for it.
+
+Finger gestures on the touchpad are not supported, only the click.
 
 ## Install
 
